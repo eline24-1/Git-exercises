@@ -1,0 +1,11 @@
+loaded_h_0(function(_){var window=this;
+_.pIb=class{constructor(a){this.Ol=a}};
+_.u("aLUfP");
+var rIb;_.qIb=!1;rIb=function(){return _.ra()&&_.La.xE()&&!navigator.userAgent.includes("GSA")};
+_.Xf(_.i_a,class extends _.bo{static Sa(){return{service:{window:_.$n}}}constructor(a){super();this.window=a.service.window.get();this.Ba=this.Ol();this.Aa=window.orientation;this.oa=()=>{const b=this.Ol();var c=this.MXb()&&Math.abs(window.orientation)===90&&this.Aa===-1*window.orientation;this.Aa=window.orientation;if(b!==this.Ba||c){this.Ba=b;for(const d of this.listeners){c=new _.pIb(b);try{d(c)}catch(e){_.da(e)}}}};this.listeners=new Set;this.window.addEventListener("resize",this.oa);this.MXb()&&
+this.window.addEventListener("orientationchange",this.oa)}addListener(a){this.listeners.add(a)}removeListener(a){this.listeners.delete(a)}Ol(){if(rIb()){var a=_.Wh(this.window);a=new _.Wd(a.width,Math.round(a.width*this.window.innerHeight/this.window.innerWidth))}else a=this.Oc()||(_.ra()?rIb():this.window.visualViewport)?_.Wh(this.window):new _.Wd(this.window.innerWidth,this.window.innerHeight);return a.height<a.width}destroy(){this.window.removeEventListener("resize",this.oa);this.window.removeEventListener("orientationchange",
+this.oa)}Oc(){return _.qIb}MXb(){return"orientation"in window}});
+_.qIb=!0;
+_.v();
+});
+// Google Inc.
